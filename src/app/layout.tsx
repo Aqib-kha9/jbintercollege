@@ -15,9 +15,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Iqra Public School | Exellence in Education (K-8)",
-  description: "Iqra Public School provides a premium and professional learning environment for students up to class 8th. Building a strong foundation for future leaders.",
-  keywords: ["Iqra Public School", "Education", "K-8 School", "Primary School", "Middle School", "Professional Education"],
+  title: "J.B Inter Collage | Excellence in Education",
+  description: "J.B Inter Collage provides a premium and professional learning environment for students. Building a strong foundation for future leaders.",
+  keywords: ["J.B Inter Collage", "Education", "School", "Professional Education"],
 };
 
 export default function RootLayout({

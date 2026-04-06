@@ -78,7 +78,7 @@ export default function Gallery() {
               <span className="text-[9px] font-black tracking-[0.4em] text-foreground/40 uppercase">Academy Culture</span>
             </div>
             <h2 className="text-4xl lg:text-7xl font-black tracking-tighter text-foreground leading-[0.85] normal-case">
-               Life at <span className="text-secondary italic font-light">Iqra </span>School
+               Life at <span className="text-secondary italic font-light">J.B Inter </span>Collage
             </h2>
           </div>
           <div className="flex items-center gap-4">

@@ -39,7 +39,7 @@ export default function FormModal({ isOpen, onClose, type }: FormModalProps) {
                   {type === "admission" ? "Admissions" : "Contact Us"}
                 </h2>
                 <p className="text-foreground/40 text-[10px] font-bold tracking-widest uppercase mt-2">
-                  {type === "admission" ? "Secure your child's future at Iqra" : "Get in touch with our team"}
+                  {type === "admission" ? "Secure your child's future at J.B Inter Collage" : "Get in touch with our team"}
                 </p>
               </div>
               <button 

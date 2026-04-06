@@ -26,7 +26,7 @@ const faqData = [
   {
     id: 4,
     category: "Curriculum",
-    question: "What curriculum does Iqra Public School follow?",
+    question: "What curriculum does J.B Inter Collage follow?",
     answer: "We follow the NCERT/CBSE aligned curriculum, blended with our unique moral development program. Our focus is on holistic growth, combining academic rigour with character building."
   },
   {
@@ -136,7 +136,7 @@ export default function FAQ() {
                       </h4>
                    </div>
                    <p className="text-sm md:text-base text-foreground/50 font-bold normal-case italic leading-relaxed">
-                     Our admission counsellors are here to help you make the best decision for your child. Reach out to us for a personalized consultation regarding your child's future at Iqra.
+                     Our admission counsellors are here to help you make the best decision for your child. Reach out to us for a personalized consultation regarding your child's future at J.B Inter Collage.
                    </p>
                 </div>
 

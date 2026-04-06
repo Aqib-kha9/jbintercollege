@@ -59,7 +59,7 @@ export default function MeetTeachers() {
             className="relative lg:pb-4 border-l-4 border-secondary pl-6"
           >
              <p className="max-w-[450px] text-xs lg:text-base text-foreground/50 leading-relaxed font-bold normal-case italic">
-               "At Iqra Public School, every child is nurtured by experts who combine traditional values with modern academic rigor."
+               "At J.B Inter Collage, every child is nurtured by experts who combine traditional values with modern academic rigor."
              </p>
           </motion.div>
         </div>

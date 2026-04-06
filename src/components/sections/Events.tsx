@@ -292,7 +292,7 @@ export default function Events() {
                                  Full Notice <ArrowRight className="w-3 h-3 group-hover/btn:translate-x-1 transition-transform" />
                               </Button>
                               <div className="hidden sm:block text-[8px] font-black text-foreground/20 tracking-widest uppercase italic">
-                                 Iqra Official Bulletin
+                                 J.B Inter Collage Bulletin
                               </div>
                            </div>
                         </div>

@@ -24,7 +24,7 @@ export default function PrincipalMessage() {
         >
           <Image 
             src="/images/iqra_principal_portrait.png" 
-            alt="Principal Mr. Rajesh Sharma"
+            alt="Principal Mr. Gayasuddin"
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-700"
             priority
@@ -76,7 +76,7 @@ export default function PrincipalMessage() {
              className="flex flex-col md:flex-row items-start md:items-center gap-8 w-full border-t border-foreground/5 pt-8"
            >
               <div className="flex flex-col">
-                 <span className="text-2xl lg:text-3xl font-black tracking-tighter text-foreground">MR. RAJESH SHARMA</span>
+                 <span className="text-2xl lg:text-3xl font-black tracking-tighter text-foreground">MR. GAYASUDDIN</span>
                  <span className="text-[10px] font-black tracking-[0.2em] text-foreground/40 mt-1">Principal & Director</span>
               </div>
               

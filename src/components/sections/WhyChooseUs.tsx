@@ -69,7 +69,7 @@ export default function WhyChooseUs() {
              transition={{ delay: 0.2 }}
              className="bg-primary text-primary-foreground text-[10px] font-black tracking-widest px-10 py-4 rounded-full hover:scale-105 transition-transform shadow-xl shadow-primary/20"
            >
-             EXPLORE IQRA
+             EXPLORE J.B INTER COLLAGE
            </motion.button>
         </div>
 
@@ -83,7 +83,7 @@ export default function WhyChooseUs() {
         >
            <Image 
              src="/images/iqra_teacher_student_interaction.png" 
-             alt="Iqra Support"
+             alt="J.B Inter Collage Support"
              fill
              className="object-cover"
              priority

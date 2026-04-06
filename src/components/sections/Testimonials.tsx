@@ -10,7 +10,7 @@ const testimonials = [
     name: "Zaid Khan", 
     role: "Software Engineer, Google", 
     location: "Bangalore, India",
-    quote: "Iqra didn't just give me books; it gave me the logical foundations that now power my career in global tech. I'll always be a student of Iqra at heart.",
+    quote: "J.B Inter Collage didn't just give me books; it gave me the logical foundations that now power my career in global tech. I'll always be a student of J.B Inter Collage at heart.",
     img: "/images/alumni_1.png" 
   },
   { 
@@ -24,7 +24,7 @@ const testimonials = [
     name: "Amit Sharma", 
     role: "Founder, TechFlow", 
     location: "Mumbai, India",
-    quote: "Confidence is the greatest asset Iqra gave me. It's the reason I dared to dream big and build something of my own from the ground up.",
+    quote: "Confidence is the greatest asset J.B Inter Collage gave me. It's the reason I dared to dream big and build something of my own from the ground up.",
     img: "/images/alumni_3.png" 
   },
 ];

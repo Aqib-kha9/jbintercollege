@@ -45,7 +45,7 @@ export default function Contact() {
               <ContactDetail 
                 icon={<MapPin className="w-5 h-5" />} 
                 title="Our Campus" 
-                detail="Soniya Vihar 3rd Pusta, New Delhi - 110094" 
+                detail="5GVC+VR5, Dharampur, Berni, UP 272189" 
               />
               <ContactDetail 
                 icon={<Phone className="w-5 h-5" />} 
@@ -55,7 +55,7 @@ export default function Contact() {
               <ContactDetail 
                 icon={<Mail className="w-5 h-5" />} 
                 title="Email Address" 
-                detail="info@iqrapublicschool.com" 
+                detail="info@jbintercollage.com" 
               />
             </div>
 

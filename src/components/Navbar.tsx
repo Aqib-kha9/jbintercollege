@@ -62,7 +62,7 @@ export function Navbar() {
             <GraduationCap className="h-4 w-4 stroke-[1.5]" />
           </div>
           <span className="font-heading text-sm sm:text-lg font-bold tracking-tight text-foreground block whitespace-nowrap">
-            IQRA PUBLIC SCHOOL
+            J.B INTER COLLAGE
           </span>
         </Link>
 

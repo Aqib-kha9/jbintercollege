@@ -10,7 +10,7 @@ export default function VirtualTour() {
       <div className="container mx-auto px-2 sm:px-2 lg:px-3 max-w-[1400px]">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
           <div>
-            <p className="text-[10px] uppercase tracking-[0.3em] text-foreground/40 font-bold mb-3">Experience IQRA</p>
+            <p className="text-[10px] uppercase tracking-[0.3em] text-foreground/40 font-bold mb-3">Experience J.B INTER COLLAGE</p>
             <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-[0.9] tracking-tight">
               VIRTUAL SCHOOL <br /> TOUR 2025
             </h2>
@@ -48,7 +48,7 @@ export default function VirtualTour() {
               Watch Full Video (4:20)
             </span>
             <p className="text-white font-heading font-black text-2xl md:text-3xl leading-tight">
-              Discover the Journey of <br /> Excellence at IQRA
+              Discover the Journey of <br /> Excellence at J.B INTER COLLAGE
             </p>
           </div>
         </motion.div>

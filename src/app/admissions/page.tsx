@@ -94,7 +94,7 @@ export default function AdmissionsPage() {
                 <div className="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center text-primary-foreground">
                   <CheckCircle2 className="w-6 h-6" />
                 </div>
-                <h3 className="text-xl font-black italic uppercase tracking-tight">Why Choose Iqra?</h3>
+                <h3 className="text-xl font-black italic uppercase tracking-tight">Why Choose J.B Inter Collage?</h3>
                 <ul className="space-y-3">
                   {['Personalized Attention', 'Modern Curriculum', 'Sports & Arts Clubs', 'Safe Campus Environment'].map(item => (
                     <li key={item} className="flex items-center gap-2 text-sm font-bold italic text-foreground/60">

@@ -23,7 +23,7 @@ export function Footer() {
                   <GraduationCap className="h-6 w-6 stroke-[2]" />
                </div>
                <span className="font-heading text-2xl md:text-3xl font-black tracking-tighter text-foreground italic uppercase">
-                 Iqra <span className="text-foreground/20 italic font-light lowercase">Public School</span>
+                 J.B <span className="text-foreground/20 italic font-light lowercase">Inter Collage</span>
                </span>
             </Link>
             <p className="text-foreground/80 text-lg md:text-xl font-medium italic leading-[1.4]">
@@ -76,9 +76,9 @@ export function Footer() {
           <div className="col-span-2 space-y-8">
              <h4 className="text-[10px] uppercase font-black tracking-[0.3em] text-foreground/20 italic">Contact Center</h4>
              <div className="space-y-6">
-                <ContactInfo icon={<MapPin className="w-4 h-4" />} label="Soniya Vihar 3rd Pusta, New Delhi 110094" />
+                <ContactInfo icon={<MapPin className="w-4 h-4" />} label="5GVC+VR5, Dharampur, Berni, UP 272189" />
                 <ContactInfo icon={<Phone className="w-4 h-4" />} label="01343-250320" />
-                <ContactInfo icon={<Mail className="w-4 h-4" />} label="info@iqrapublicschool.com" />
+                <ContactInfo icon={<Mail className="w-4 h-4" />} label="info@jbintercollage.com" />
              </div>
           </div>
         </div>
@@ -87,7 +87,7 @@ export function Footer() {
         <div className="pt-10 border-t border-foreground/5 flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden">
           <div className="flex flex-col md:flex-row items-center gap-3">
              <p className="text-[10px] font-black uppercase tracking-widest text-foreground/40">
-               © {currentYear} Iqra Public School.
+               © {currentYear} J.B Inter Collage.
              </p>
              <div className="hidden md:block w-1 h-1 rounded-full bg-foreground/20" />
              <p className="text-[10px] font-black uppercase tracking-widest text-foreground/40 flex items-center gap-2">
